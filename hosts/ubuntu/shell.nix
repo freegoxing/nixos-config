@@ -121,6 +121,7 @@ in
 
   home.sessionVariables = {
     APT_PAGER = "cat";
+    NIX_PAGER = "cat";
     DIRENV_LOG_FORMAT = "";
     MATLAB_R2024A_HOME = "/opt/MATLAB/R2024a";
     MTI_VCO_MODE = "64";
