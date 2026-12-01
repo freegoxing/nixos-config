@@ -81,6 +81,7 @@ in
     cutecom
     krop
     nvd
+    qbittorrent
   ];
 
   programs.home-manager.enable = true;
