@@ -46,6 +46,8 @@ in
 
       vulkan-tools
       procps
+
+      nautilus
     ];
 
     winePackages = with pkgs; [
