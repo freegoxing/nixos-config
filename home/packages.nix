@@ -1,5 +1,10 @@
 { pkgs, ... }:
+
 {
+  nixpkgs.overlays = [
+    (import ../overlays/prismlauncher.nix)
+  ];
+
   home.packages = with pkgs; [
     # Nix
     cachix
