@@ -31,6 +31,8 @@ in
         "vscode"
         "chatgpt"
         "chatgpt-primary-runtime"
+        "steam"
+        "steam-unwrapped"
       ];
 
     nvidia.acceptLicense = true;
@@ -70,6 +72,7 @@ in
     nur.baidunetdisk
     nur.lceda-pro
     nur.equation-exporter
+    nur.codexplusplus
     z-library-desktop
 
     cargo-tauri
@@ -82,6 +85,7 @@ in
     krop
     nvd
     qbittorrent
+    steam
   ];
 
   programs.home-manager.enable = true;
