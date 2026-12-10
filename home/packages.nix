@@ -54,6 +54,7 @@
     inkscape
     drawio
     geogebra
+    imagemagick
 
     # Multimedia
     vlc
