@@ -42,6 +42,7 @@ in
     (import ../../overlays/chatgpt.nix)
     (import ../../overlays/krop.nix)
     (import ../../overlays/cutecom.nix)
+    (import ../../overlays/steam.nix)
   ];
 
   imports = [
