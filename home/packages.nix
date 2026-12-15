@@ -53,6 +53,7 @@
 
     # Documentation & publishing
     typst
+    pandoc
     texstudio
     obsidian
     hexo-cli
@@ -61,12 +62,14 @@
     wpsoffice-cn
     okular-unified
     pdfarranger
+    pdf2svg
 
     # Graphics & science
     inkscape
     drawio
     geogebra
     imagemagick
+    pngquant
 
     # Multimedia
     vlc
