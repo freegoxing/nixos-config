@@ -3,6 +3,7 @@
 {
   nixpkgs.overlays = [
     (import ../overlays/prismlauncher.nix)
+    (import ../overlays/okular.nix)
   ];
 
   home.packages = with pkgs; [
@@ -18,10 +19,19 @@
     tokei
     mdcat
     curl
+    dos2unix
+    hexedit
+    ripgrep
+    lz4
+    lzip
+    pigz
     unrar
 
     # Development tools
     cmake
+    clang
+    sdcc
+    gputils
     uv
     pnpm
     gh
@@ -49,7 +59,7 @@
 
     # Office & PDF
     wpsoffice-cn
-    kdePackages.okular
+    okular-unified
     pdfarranger
 
     # Graphics & science
