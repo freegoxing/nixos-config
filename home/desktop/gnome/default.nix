@@ -3,6 +3,7 @@
     ./appearance.nix
     ./extensions.nix
     ../qt.nix
+    ../fonts.nix
   ];
 
   dconf.enable = true;

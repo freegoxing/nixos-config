@@ -1,11 +1,11 @@
-{ pkgs, ... }:
+{ ... }:
 
 {
   programs.kitty = {
     enable = true;
 
     font = {
-      name = "FantasqueSansM Nerd Font Mono Bold";
+      name = ''family="FantasqueSansM Nerd Font Mono" style="Bold"'';
       size = 14;
     };
 
@@ -56,6 +56,4 @@
     # explicitly enable Kitty's shell integration.
     shellIntegration.mode = null;
   };
-
-  home.packages = [ pkgs.nerd-fonts.fantasque-sans-mono ];
 }
