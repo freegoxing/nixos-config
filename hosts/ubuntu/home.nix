@@ -33,6 +33,8 @@ in
         "chatgpt-primary-runtime"
         "steam"
         "steam-unwrapped"
+        "nutstore"
+        "unrar"
       ];
 
     nvidia.acceptLicense = true;
@@ -42,12 +44,12 @@ in
     (import ../../overlays/chatgpt.nix)
     (import ../../overlays/krop.nix)
     (import ../../overlays/cutecom.nix)
-    (import ../../overlays/steam.nix)
   ];
 
   imports = [
     ../../home/desktop/gnome
     ../../home/desktop/gtk.nix
+    ../../home/desktop/mime.nix
     ../../home/shell
     ./shell.nix
     ./ssh.nix
@@ -63,6 +65,7 @@ in
     ../../home/programs/direnv.nix
     ../../home/programs/git.nix
     ../../home/programs/ssh
+    ../../home/programs/steam.nix
   ];
 
   home.username = "free";
@@ -74,6 +77,7 @@ in
     nur.lceda-pro
     nur.equation-exporter
     nur.codexplusplus
+    nur.nutstore
     z-library-desktop
 
     cargo-tauri
@@ -86,7 +90,6 @@ in
     krop
     nvd
     qbittorrent
-    steam
   ];
 
   programs.home-manager.enable = true;

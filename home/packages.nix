@@ -17,6 +17,8 @@
     jq
     tokei
     mdcat
+    curl
+    unrar
 
     # Development tools
     cmake
