@@ -66,6 +66,7 @@
 
     # Graphics & science
     inkscape
+    gimp
     drawio
     geogebra
     imagemagick
