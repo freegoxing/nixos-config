@@ -17,7 +17,10 @@
 
       push.autoSetupRemote = true;
 
-      core.autocrlf = "input";
+      core = {
+        autocrlf = "input";
+        quotePath = false;
+      };
     };
   };
 
