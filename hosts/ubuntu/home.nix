@@ -35,6 +35,8 @@ in
         "steam-unwrapped"
         "nutstore"
         "unrar"
+        "quartus-prime-lite"
+        "quartus-prime-lite-unwrapped"
       ];
 
     nvidia.acceptLicense = true;
@@ -66,6 +68,7 @@ in
     ../../home/programs/git.nix
     ../../home/programs/ssh
     ../../home/programs/steam.nix
+    ../../home/programs/quartus.nix
   ];
 
   home.username = "free";
