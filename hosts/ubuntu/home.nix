@@ -46,6 +46,7 @@ in
     (import ../../overlays/chatgpt.nix)
     (import ../../overlays/krop.nix)
     (import ../../overlays/cutecom.nix)
+    (import ../../overlays/quartus.nix)
   ];
 
   imports = [
@@ -68,7 +69,6 @@ in
     ../../home/programs/git.nix
     ../../home/programs/ssh
     ../../home/programs/steam.nix
-    ../../home/programs/quartus.nix
   ];
 
   home.username = "free";
