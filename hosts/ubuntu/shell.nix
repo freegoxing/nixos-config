@@ -107,11 +107,7 @@ in
     # Preserve the original ordering: local and STM32 paths precede defaults,
     # while MATLAB, ModelSim, Verible, and Quartus follow the existing PATH.
     export PATH="${homeDir}/.local/bin:$PATH"
-    export PATH="/opt/st/stm32cubeclt_1.18.0/GNU-tools-for-STM32/bin:$PATH"
     export PATH="$PATH:/opt/MATLAB/R2024a/bin"
-    export PATH="$PATH:/opt/mentor/modelsim2020.4/modeltech/bin"
-    export PATH="$PATH:/opt/verible/bin"
-    export PATH="$PATH:/opt/altera/13.1/quartus/bin"
 
     case ":$PATH:" in
       *":${pnpmHome}/bin:"*) ;;
@@ -124,8 +120,6 @@ in
     NIX_PAGER = "cat";
     DIRENV_LOG_FORMAT = "";
     MATLAB_R2024A_HOME = "/opt/MATLAB/R2024a";
-    MTI_VCO_MODE = "64";
-    LM_LICENSE_FILE = "/opt/mentor/modelsim2020.4/license.lic";
     PNPM_HOME = pnpmHome;
   };
 }
