@@ -113,7 +113,7 @@ let
     };
 
     quartus = {
-      desktop = "Quartus II 13.1 (64-bit) Web Edition.desktop";
+      desktop = "quartus-prime-lite.desktop";
 
       types = [
         {
@@ -138,6 +138,40 @@ let
           mime = "application/x-quartus-workspace";
           comment = "Quartus Workspace";
           patterns = [ "*.qws" ];
+        }
+        {
+          mime = "application/x-quartus-ip";
+          comment = "Quartus IP Configuration";
+          patterns = [ "*.qip" ];
+          parent = "text/plain";
+        }
+        {
+          mime = "application/x-quartus-memory-init";
+          comment = "Quartus Memory Initialization File";
+          patterns = [ "*.mif" ];
+          parent = "text/plain";
+        }
+        {
+          mime = "application/x-quartus-sram-object";
+          comment = "Quartus SRAM Object File";
+          patterns = [ "*.sof" ];
+        }
+        {
+          mime = "application/x-quartus-programmer-object";
+          comment = "Quartus Programmer Object File";
+          patterns = [ "*.pof" ];
+        }
+        {
+          mime = "application/x-quartus-programmer-chain";
+          comment = "Quartus Programmer Chain Description";
+          patterns = [ "*.cdf" ];
+          parent = "text/plain";
+        }
+        {
+          mime = "application/x-synopsys-design-constraints";
+          comment = "Synopsys Design Constraints";
+          patterns = [ "*.sdc" ];
+          parent = "text/plain";
         }
       ];
     };

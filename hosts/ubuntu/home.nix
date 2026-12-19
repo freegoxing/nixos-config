@@ -93,7 +93,7 @@ in
     krop
     nvd
     qbittorrent
-    quartus-prime-lite
+    quartus-prime-lite-custom
   ];
 
   programs.home-manager.enable = true;

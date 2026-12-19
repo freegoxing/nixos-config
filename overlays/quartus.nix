@@ -1,30 +1,22 @@
 _final: prev: {
-  quartus-prime-lite-custom =
-    (prev.quartus-prime-lite.override {
-      supportedDevices = [
-        "Cyclone V"
-      ];
+  quartus-prime-lite-custom = prev.quartus-prime-lite.override {
+    supportedDevices = [
+      "Cyclone V"
+    ];
 
-      withQuesta = false;
-    }).overrideAttrs
-      (old: {
-        nativeBuildInputs = (old.nativeBuildInputs or [ ]) ++ [
-          prev.desktop-file-utils
-        ];
+    withQuesta = false;
 
-        postFixup = (old.postFixup or "") + ''
-          desktopFile="$out/share/applications/quartus-prime-lite.desktop"
+    makeDesktopItem =
+      args:
+      prev.makeDesktopItem (
+        args
+        // {
+          exec = "quartus %f";
 
-          desktop-file-edit \
-            --set-key=Exec \
-            --set-value="quartus %f" \
-            "$desktopFile"
-
-          desktop-file-edit \
-            --add-mime-type="application/x-quartus-project" \
-            "$desktopFile"
-
-          desktop-file-validate "$desktopFile"
-        '';
-      });
+          mimeTypes = (args.mimeTypes or [ ]) ++ [
+            "application/x-quartus-project"
+          ];
+        }
+      );
+  };
 }
