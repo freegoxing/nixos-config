@@ -69,6 +69,7 @@ in
     ../../home/programs/git.nix
     ../../home/programs/ssh
     ../../home/programs/steam.nix
+    ../../home/programs/texstudio.nix
   ];
 
   home.username = "free";

@@ -54,7 +54,6 @@
     # Documentation & publishing
     typst
     pandoc
-    texstudio
     obsidian
     hexo-cli
 
