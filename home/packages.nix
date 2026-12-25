@@ -26,6 +26,7 @@
     lzip
     pigz
     unrar
+    serie
 
     # Development tools
     cmake
